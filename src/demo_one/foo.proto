@@ -1,0 +1,14 @@
+// Here is some proto I got from a vendor. I don't want to lint it because I
+// don't control the content.
+syntax = "proto2";
+
+package src.demo_one;
+
+enum TestEnum {
+    TEST_ENUM_UNSPECIFIED = 0;
+    TEST_ENUM_VALID = 1;
+}
+
+message Test {
+    optional TestEnum test_field = 1;
+}

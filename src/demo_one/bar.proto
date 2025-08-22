@@ -1,0 +1,10 @@
+// For layout reasons that are helpful, this file is placed in the same folder
+// as the proto we get from a vendor. We _do_ control the content, so we want to
+// lint this one.
+syntax = "proto2";
+
+package src.demo_one;
+
+message Zip {
+    optional string ZIP_field = 1;
+}

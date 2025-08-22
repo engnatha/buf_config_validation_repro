@@ -1,0 +1,13 @@
+// Here's some other proto we maintain somewhere else in the repo.
+syntax = "proto2";
+
+package src.demo_two;
+
+enum BadEnum {
+    BAD_ENUM_UNKNOWN = 0;
+    BAD_FIELD = 1;
+}
+
+message Test {
+    optional BadEnum test_field = 1;
+}

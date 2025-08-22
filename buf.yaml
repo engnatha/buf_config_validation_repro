@@ -1,0 +1,21 @@
+version: v1
+lint:
+  use:
+    - STANDARD
+  except:
+    - PACKAGE_VERSION_SUFFIX
+  ignore:
+    - src/demo_one
+    - "!src/demo_one/bar.proto"
+
+# version: v2
+# modules:
+#   - path: src
+#     lint:
+#       use:
+#         - STANDARD
+#       except:
+#         - PACKAGE_VERSION_SUFFIX
+#       ignore:
+#         - src/demo_one
+#         - !src/demo_one/bar.proto
